@@ -4,6 +4,11 @@
 
 An application receives a payment provider's event but has to decide whether to grant access. A deliberately faulty baseline grants twice when events repeat, grants despite a wrong amount, and rolls back a paid status when an older failure arrives.
 
+## Portfolio walkthrough & report
+
+- [26-second walkthrough (MP4)](walkthrough.mp4)
+- [Sample client delivery report (PDF)](sample-client-delivery-report.pdf) — example of how a scoped engineering engagement is documented, not a paid client deliverable.
+
 ## Run it
 
 Python 3.12 tested; standard library only. Unzip this folder, then run:

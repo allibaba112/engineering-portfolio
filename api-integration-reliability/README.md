@@ -4,6 +4,8 @@
 Python 3.12 and SQLite, standard library only. No networking, credentials,
 production data, real customers, payments, or OpenGuard Pay code.
 
+[26-second portfolio walkthrough (MP4)](walkthrough.mp4)
+
 ## Business problem
 
 An online shop must import immutable fulfillment events from a supplier. Missing

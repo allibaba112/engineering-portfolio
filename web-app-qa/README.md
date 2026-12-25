@@ -2,6 +2,8 @@
 
 **Self-directed, AI-assisted engineering demonstration.** This is original synthetic proof of work, not a client engagement, live application, penetration test, production-readiness assessment, or certification. No OpenGuard Pay source or devnet data is included, and no external system was tested.
 
+[26-second portfolio walkthrough (MP4)](walkthrough.mp4)
+
 ## Business problem
 
 A shared help-desk SaaS should let each organization see its own tickets and permit agents, not read-only viewers, to write a note. A functional UI alone does not demonstrate that the backend enforces that boundary. This local two-tenant fixture demonstrates detection, repair and regression testing through real HTTP requests.

@@ -17,17 +17,17 @@ These three independent, self-directed case studies use fictional data and inten
 **62 executed tests:** 10 deliberately seeded baseline fault reproductions and 52 corrected-behaviour/regression tests, across three separate fixtures. Results describe the bounded examples only.
 
 ### 01 — Checkout reliability
-[Source and test evidence](checkout-reliability/README.md)
+[Source and test evidence](checkout-reliability/README.md) · [26-second walkthrough (MP4)](checkout-reliability/walkthrough.mp4) · [Sample client delivery report (PDF)](checkout-reliability/sample-client-delivery-report.pdf)
 
 ![Checkout reliability case study](checkout-reliability/case-study.png)
 
 ### 02 — API integration reliability
-[Source and test evidence](api-integration-reliability/README.md)
+[Source and test evidence](api-integration-reliability/README.md) · [26-second walkthrough (MP4)](api-integration-reliability/walkthrough.mp4)
 
 ![API integration reliability case study](api-integration-reliability/case-study.png)
 
 ### 03 — Web application QA
-[Source and test evidence](web-app-qa/README.md)
+[Source and test evidence](web-app-qa/README.md) · [26-second walkthrough (MP4)](web-app-qa/walkthrough.mp4)
 
 ![Web application QA case study](web-app-qa/case-study.png)
 
