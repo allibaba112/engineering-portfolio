@@ -1,0 +1,31 @@
+{
+  "fixture": "synthetic immutable fulfillment-event feed",
+  "baseline_first_page_rows": 2,
+  "baseline_full_raw_rows": 5,
+  "baseline_unique_event_ids": 4,
+  "baseline_transient_failure": "HTTP 429",
+  "corrected": {
+    "inserted": 4,
+    "duplicates": 1,
+    "pages": 3,
+    "finished": true
+  },
+  "persisted_unique_events": 4,
+  "provider_calls": [
+    "START",
+    "page-2",
+    "page-2",
+    "page-2",
+    "page-3"
+  ],
+  "recorded_waits_seconds": [
+    2,
+    2
+  ],
+  "second_run": {
+    "inserted": 0,
+    "duplicates": 0,
+    "pages": 0,
+    "finished": true
+  }
+}

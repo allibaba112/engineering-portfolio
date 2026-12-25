@@ -1,0 +1,31 @@
+{
+  "title": "Web Application QA | Tenant Access & Role Regression Testing",
+  "scope": "Self-directed synthetic local HTTP fixture; not client work",
+  "baseline_defects_reproduced": 4,
+  "corrected_regression_tests_passed": 20,
+  "total_test_cases_passed": 24,
+  "python": "3.12.16",
+  "test_command": "python3 -m unittest -v test_app",
+  "observed_before_after": [
+    {
+      "scenario": "Foreign ticket read",
+      "before": "200, foreign data returned",
+      "after": "404, same as unknown ticket"
+    },
+    {
+      "scenario": "Foreign note write",
+      "before": "201, note added",
+      "after": "404, notes unchanged"
+    },
+    {
+      "scenario": "Viewer note write",
+      "before": "201, note added",
+      "after": "403, notes unchanged"
+    },
+    {
+      "scenario": "Blank note",
+      "before": "201, blank note added",
+      "after": "400, notes unchanged"
+    }
+  ]
+}

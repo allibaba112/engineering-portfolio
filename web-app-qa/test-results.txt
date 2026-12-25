@@ -1,0 +1,29 @@
+test_01_foreign_ticket_exposed (test_app.BaselineReproductions.test_01_foreign_ticket_exposed) ... ok
+test_02_foreign_ticket_changed (test_app.BaselineReproductions.test_02_foreign_ticket_changed) ... ok
+test_03_viewer_can_write (test_app.BaselineReproductions.test_03_viewer_can_write) ... ok
+test_04_blank_note_accepted (test_app.BaselineReproductions.test_04_blank_note_accepted) ... ok
+test_01_own_ticket_read (test_app.CorrectedRegression.test_01_own_ticket_read) ... ok
+test_02_other_tenant_reads_own_ticket (test_app.CorrectedRegression.test_02_other_tenant_reads_own_ticket) ... ok
+test_03_foreign_ticket_indistinguishable_from_missing (test_app.CorrectedRegression.test_03_foreign_ticket_indistinguishable_from_missing) ... ok
+test_04_foreign_ticket_mutation_denied (test_app.CorrectedRegression.test_04_foreign_ticket_mutation_denied) ... ok
+test_05_reverse_tenant_foreign_read_denied (test_app.CorrectedRegression.test_05_reverse_tenant_foreign_read_denied) ... ok
+test_06_viewer_own_read_allowed (test_app.CorrectedRegression.test_06_viewer_own_read_allowed) ... ok
+test_07_viewer_write_denied_no_mutation (test_app.CorrectedRegression.test_07_viewer_write_denied_no_mutation) ... ok
+test_08_client_supplied_headers_cannot_override_tenant (test_app.CorrectedRegression.test_08_client_supplied_headers_cannot_override_tenant) ... ok
+test_09_client_supplied_role_cannot_upgrade_viewer (test_app.CorrectedRegression.test_09_client_supplied_role_cannot_upgrade_viewer) ... ok
+test_10_missing_bearer_denied (test_app.CorrectedRegression.test_10_missing_bearer_denied) ... ok
+test_11_invalid_bearer_denied (test_app.CorrectedRegression.test_11_invalid_bearer_denied) ... ok
+test_12_valid_note_added_to_owned_ticket (test_app.CorrectedRegression.test_12_valid_note_added_to_owned_ticket) ... ok
+test_13_blank_note_denied_no_mutation (test_app.CorrectedRegression.test_13_blank_note_denied_no_mutation) ... ok
+test_14_wrong_note_type_denied_no_mutation (test_app.CorrectedRegression.test_14_wrong_note_type_denied_no_mutation) ... ok
+test_15_malformed_json_denied_no_mutation (test_app.CorrectedRegression.test_15_malformed_json_denied_no_mutation) ... ok
+test_16_extra_claim_fields_rejected (test_app.CorrectedRegression.test_16_extra_claim_fields_rejected) ... ok
+test_17_wrong_media_type_rejected (test_app.CorrectedRegression.test_17_wrong_media_type_rejected) ... ok
+test_18_overlong_note_denied (test_app.CorrectedRegression.test_18_overlong_note_denied) ... ok
+test_19_oversized_body_denied (test_app.CorrectedRegression.test_19_oversized_body_denied) ... ok
+test_20_nonobject_json_denied (test_app.CorrectedRegression.test_20_nonobject_json_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.291s
+
+OK

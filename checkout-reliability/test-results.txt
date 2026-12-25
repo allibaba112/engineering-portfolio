@@ -1,0 +1,24 @@
+test_duplicate_grant (test_checkout.ReproduceBaseline.test_duplicate_grant) ... ok
+test_late_failure_reverses_paid_status (test_checkout.ReproduceBaseline.test_late_failure_reverses_paid_status) ... ok
+test_wrong_value_granted (test_checkout.ReproduceBaseline.test_wrong_value_granted) ... ok
+test_concurrent_retry (test_checkout.VerifyFix.test_concurrent_retry) ... ok
+test_duplicate_delivery (test_checkout.VerifyFix.test_duplicate_delivery) ... ok
+test_event_id_conflict (test_checkout.VerifyFix.test_event_id_conflict) ... ok
+test_failure_after_payment (test_checkout.VerifyFix.test_failure_after_payment) ... ok
+test_failure_before_payment (test_checkout.VerifyFix.test_failure_before_payment) ... ok
+test_malformed_signed_payload (test_checkout.VerifyFix.test_malformed_signed_payload) ... ok
+test_new_payment_after_paid (test_checkout.VerifyFix.test_new_payment_after_paid) ... ok
+test_payment_used_across_orders (test_checkout.VerifyFix.test_payment_used_across_orders) ... ok
+test_rollback_and_retry (test_checkout.VerifyFix.test_rollback_and_retry) ... ok
+test_same_payment_new_event (test_checkout.VerifyFix.test_same_payment_new_event) ... ok
+test_stale_signature (test_checkout.VerifyFix.test_stale_signature) ... ok
+test_tampered_signature (test_checkout.VerifyFix.test_tampered_signature) ... ok
+test_unknown_order (test_checkout.VerifyFix.test_unknown_order) ... ok
+test_valid_payment (test_checkout.VerifyFix.test_valid_payment) ... ok
+test_wrong_amount (test_checkout.VerifyFix.test_wrong_amount) ... ok
+test_wrong_currency (test_checkout.VerifyFix.test_wrong_currency) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.060s
+
+OK

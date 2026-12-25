@@ -1,0 +1,24 @@
+test_baseline_first_page_drops_two_unique_events (test_sync_demo.BaselineFaultReproductions.test_baseline_first_page_drops_two_unique_events) ... ok
+test_baseline_rate_limit_aborts_sync (test_sync_demo.BaselineFaultReproductions.test_baseline_rate_limit_aborts_sync) ... ok
+test_baseline_raw_append_duplicates_event (test_sync_demo.BaselineFaultReproductions.test_baseline_raw_append_duplicates_event) ... ok
+test_01_pagination_and_dedup (test_sync_demo.CorrectedBehavior.test_01_pagination_and_dedup) ... ok
+test_02_rate_limit_and_timeout_recover (test_sync_demo.CorrectedBehavior.test_02_rate_limit_and_timeout_recover) ... ok
+test_03_server_error_retries (test_sync_demo.CorrectedBehavior.test_03_server_error_retries) ... ok
+test_04_nonretryable_unauthorized_stops_immediately (test_sync_demo.CorrectedBehavior.test_04_nonretryable_unauthorized_stops_immediately) ... ok
+test_05_retry_exhaustion_preserves_checkpoint (test_sync_demo.CorrectedBehavior.test_05_retry_exhaustion_preserves_checkpoint) ... ok
+test_06_retry_after_beyond_budget_stops_no_early_retry (test_sync_demo.CorrectedBehavior.test_06_retry_after_beyond_budget_stops_no_early_retry) ... ok
+test_07_invalid_retry_after_rejected (test_sync_demo.CorrectedBehavior.test_07_invalid_retry_after_rejected) ... ok
+test_08_completion_rerun_does_not_fetch_or_insert (test_sync_demo.CorrectedBehavior.test_08_completion_rerun_does_not_fetch_or_insert) ... ok
+test_09_persistent_restart_after_retry_exhaustion (test_sync_demo.CorrectedBehavior.test_09_persistent_restart_after_retry_exhaustion) ... ok
+test_10_fault_before_checkpoint_rolls_back_rows_and_cursor (test_sync_demo.CorrectedBehavior.test_10_fault_before_checkpoint_rolls_back_rows_and_cursor) ... ok
+test_11_changed_payload_rolls_back_entire_page (test_sync_demo.CorrectedBehavior.test_11_changed_payload_rolls_back_entire_page) ... ok
+test_12_malformed_record_stops_before_page_write (test_sync_demo.CorrectedBehavior.test_12_malformed_record_stops_before_page_write) ... ok
+test_13_immediate_cursor_loop_detected (test_sync_demo.CorrectedBehavior.test_13_immediate_cursor_loop_detected) ... ok
+test_14_backward_cursor_loop_detected (test_sync_demo.CorrectedBehavior.test_14_backward_cursor_loop_detected) ... ok
+test_15_empty_intermediate_page_advances (test_sync_demo.CorrectedBehavior.test_15_empty_intermediate_page_advances) ... ok
+test_16_duplicate_inside_single_page_writes_once (test_sync_demo.CorrectedBehavior.test_16_duplicate_inside_single_page_writes_once) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.011s
+
+OK
